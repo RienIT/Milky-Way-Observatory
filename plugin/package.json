@@ -42,13 +42,13 @@
     "@heroui/styles": "^3.2.8",
     "astronomy-engine": "^2.1.19",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.78.0",
+    "lucide-react": "^1.81.0",
     "motion": "^14.14.0",
     "tailwind-merge": "^3.7.1",
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",
     "typescript": "^5.9.3"
