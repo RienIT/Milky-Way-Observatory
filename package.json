@@ -22,7 +22,7 @@
     "@heroui/react": "^3.2.8",
     "@types/three": "^0.187.0",
     "astronomy-engine": "^2.1.19",
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.81.0",
     "motion": "^14.14.0",
