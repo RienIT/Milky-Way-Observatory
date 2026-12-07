@@ -18,7 +18,7 @@
     "clean": "next clean"
   },
   "dependencies": {
-    "@google/genai": "^3.6.1",
+    "@google/genai": "^3.7.0",
     "@heroui/react": "^3.2.8",
     "@types/three": "^0.187.0",
     "astronomy-engine": "^2.1.19",
